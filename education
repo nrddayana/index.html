@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | Nur Anisa Dayana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top" data-page-name="Education">
+
+<!-- TOP BANNER -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A Little Space About Me</div>
+    <h1 id="pageTitle">Welcome to Dayana's Website!</h1>
+  </div>
+</header>
+
+<!-- MARQUEE BAWAH BANNER -->
+<div class="marquee-bar">
+  <marquee>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</marquee>
+</div>
+
+<!-- NAVIGATION MENU -->
+<div class="nav-wrap">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="index.html">MY SPACE ✦</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+      ☰ Menu
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" id="nav-home">Home Page</a></li>
+      <li><a href="biodata.html" id="nav-biodata">Biodata</a></li>
+      <li><a href="education.html" id="nav-education" class="active">Education</a></li>
+      <li><a href="experience.html" id="nav-experience">Experience</a></li>
+      <li><a href="family.html" id="nav-family">Family</a></li>
+      <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main class="container">
+  <div class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">My Learning Journey</div>
+        <h2>Education Background</h2>
+        <p>Every institution has shaped who I am today.</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="edu-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Level Education</th>
+              <th rowspan="2">Year / Period</th>
+              <th colspan="2" style="text-align: center;">Institution Details</th>
+              <th rowspan="2">Programme / Result</th>
+              <th rowspan="2">Location Map</th>
+            </tr>
+            <tr>
+              <th>School / Campus Photo</th>
+              <th>Institution Name</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- KINDERGARTEN -->
+            <tr>
+              <td><b>Kindergarten</b></td>
+              <td>2010 – 2012<br><small style="color: var(--muted);">(Age 4-6)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo taski abim.WEBP" alt="Kindergarten" class="school-img" onerror="this.src='https://placehold.co/200x200/d9c4f5/30233e?text=Kindergarten'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="togglePreview('photoTaski', 'TASKI ABIM Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoTaski" src="taski abim.jpeg" alt="TASKI ABIM Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=TASKI+ABIM+Photo'">
+              </td>
+              <td>
+                <strong>TASKI ABIM Al Hidayah</strong><br>
+                <small style="color: var(--muted);">Miri, Sarawak</small>
+              </td>
+              <td>Preschool</td>
+              <td>
+                <a href="https://www.google.com/maps/place/Taski%2FTahfiz+ABIM/@4.4317797,114.0109838,17z/data=!4m10!1m2!2m1!1staski+abim+al+hidayah+miri!3m6!1s0x321f4ef78850d795:0xf726dcf723014cb3!8m2!3d4.4317797!4d114.0131725!15sChp0YXNraSBhYmltIGFsIGhpZGF5YWggbWlyaZIBF2VkdWNhdGlvbmFsX2luc3RpdHV0aW9u4AEA!16s%2Fg%2F11c605dgfv?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('TASKI ABIM Al Hidayah Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- PRIMARY 1 -->
+            <tr>
+              <td rowspan="2"><b>Primary</b></td>
+              <td>2013 – 2014<br><small style="color: var(--muted);">(Standard 1-2)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo sk anchi.WEBP" alt="Primary School 1" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+1'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="togglePreview('photoSkAnchi', 'SK Anchi Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSkAnchi" src="sk anchi.jpeg" alt="SK Anchi Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SK+Anchi+Photo'">
+              </td>
+              <td>
+                <strong>SK Anchi</strong><br>
+                <small style="color: var(--muted);">Miri, Sarawak</small>
+              </td>
+              <td>Primary Education</td>
+              <td>
+                <a href="https://www.google.com/maps/place/Anchi+National+Primary+School/@4.4280615,114.0074295,8a,75y,197.69h,90t/data=!3m7!1e1!3m5!1sGJg0QdnE3WlLWw5_Z2dpYg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DGJg0QdnE3WlLWw5_Z2dpYg%26yaw%3D197.69214!7i16384!8i8192!4m14!1m7!3m6!3m6!1s0x321f4efc7776e583:0x358d9f35d7864a4e!2sAnchi+National+Primary+School!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b!3m5!1s0x321f4efc7776e583:0x358d9f35d7864a4e!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Anchi Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- PRIMARY 2 -->
+            <tr>
+              <td>2015 – 2018<br><small style="color: var(--muted);">(Standard 3-6)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo skpp14(1).jpg" alt="Primary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+2'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="togglePreview('photoSkpp14', 'SK Putrajaya Presint 14(1) Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSkpp14" src="skpp14(1).jpeg" alt="SKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SKPP+14(1)+Photo'">
+              </td>
+              <td>
+                <strong>SK Putrajaya Presint 14(1)</strong><br>
+                <small style="color: var(--muted);">Putrajaya</small>
+              </td>
+              <td>
+                Primary Education (<abbr title="Ujian Pencapaian Sekolah Rendah">UPSR</abbr>)<br>
+                <a href="javascript:void(0)" class="map-btn" onclick="togglePreview('upsrImgPreview', 'UPSR Result 📄')">
+                  📄 View Result
+                </a>
+                <br>
+                <img id="upsrImgPreview" src="result upsr.jpeg" alt="UPSR Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
+              </td>
+              <td>
+                <a href="https://www.google.com/maps/place/SK+Putrajaya+Presint+14(1)/@2.953996,101.7242803,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9c9eeb55707:0xe259885d10f3de34!8m2!3d2.953996!4d101.7242803!16s%2Fg%2F113qbm6yx?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Putrajaya Presint 14(1) Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- SECONDARY 1 -->
+            <tr>
+              <td rowspan="2"><b>Secondary</b></td>
+              <td>2019 – 2021<br><small style="color: var(--muted);">(Form 1-3)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo smkpp14(1).WEBP" alt="Secondary School" class="school-img" onerror="this.src='https://placehold.co/150x100/f2d9ef/30233e?text=Secondary+School'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="togglePreview('photoSmkpp14', 'SMK Putrajaya Presint 14(1) Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSmkpp14" src="smkpp14(1).jpeg" alt="SMKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/f2d9ef/30233e?text=SMKPP+14(1)+Photo'">
+              </td>
+              <td>
+                <strong>SMK Putrajaya Presint 14(1)</strong><br>
+                <small style="color: var(--muted);">Putrajaya</small>
+              </td>
+              <td>Secondary Education</td>
+              <td>
+                <a href="https://www.google.com/maps/place/SMK+Putrajaya+Presint+14+(1)/@2.9524591,101.7225472,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9f67458c405:0x9441af2ec41bf69f!8m2!3d2.9524591!4d101.7225472!16s%2Fg%2F1ygbcjwln?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Putrajaya Presint 14(1) 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- SECONDARY 2 -->
+            <tr>
+              <td>2022 – 2023<br><small style="color: var(--muted);">(Form 4-5)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo smkbp.WEBP" alt="Secondary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Secondary+School+2'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="togglePreview('photoSmkbp', 'SMK Bandar Penawar Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSmkbp" src="smkbp.jpeg" alt="SMK Bandar Penawar Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/d9c4f5/30233e?text=SMKBP+Photo'">
+              </td>
+              <td>
+                <strong>SMK Bandar Penawar</strong><br>
+                <small style="color: var(--muted);">Bandar Penawar, Johor</small>
+              </td>
+              <td>
+                Secondary Education (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>)<br>
+                <a href="javascript:void(0)" class="map-btn" onclick="togglePreview('spmImgPreview', 'SPM Result 📄')">
+                  📄 View Result
+                </a>
+                <br>
+                <img id="spmImgPreview" src="result spm.jpeg" alt="SPM Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
+              </td>
+              <td>
+                <a href="https://www.google.com/maps/place/SMK+BANDAR+PENAWAR/@1.5872691,104.1459169,13z/data=!4m10!1m2!2m1!1ssmk+bandar+penawar+kota+tinggi!3m6!1s0x31da4d004ca57d2b:0xe850ec7b7e6fb556!8m2!3d1.5628313!4d104.2283755!15sCh5zbWsgYmFuZGFyIHBlbmF3YXIga290YSB0aW5nZ2mSARBzZWNvbmRhcnlfc2Nob29s4AEA!16s%2Fg%2F11vpp8q16n?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Bandar Penawar Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- TERTIARY -->
+            <tr>
+              <td><b>Tertiary</b></td>
+              <td>2023 – Present</td>
+              <td class="school-photo-cell">
+                <img src="logo uitm.png" alt="University Campus" class="school-img" onerror="this.src='https://placehold.co/150x100/b99add/ffffff?text=UiTM+Campus'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="togglePreview('photoUitm', 'UiTM Segamat Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoUitm" src="uitm class.jpeg" alt="UiTM Segamat Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/b99add/ffffff?text=UiTM+Segamat+Photo'">
+              </td>
+              <td>
+                <strong>Universiti Teknologi MARA (UiTM)</strong><br>
+                <small style="color: var(--muted);">Cawangan Johor, Kampus Segamat</small>
+              </td>
+              <td>Diploma in Information Management</td>
+              <td>
+                <a href="https://www.google.com/maps/place/UiTM+Cawangan+Johor,+Kampus+Segamat/@2.4879644,102.7267277,17z/data=!3m1!4b1!4m6!3m5!1s0x31ce2c6ce929a871:0xc0dfa5fe6922a589!8m2!3d2.4879644!4d102.7293026!16s%2Fg%2F187cd8bw?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('UiTM Segamat Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- WIDGET JAM & TARIKH -->
+  <div class="cute-clock-widget" aria-live="off">
+    <div class="date-box">
+      <span>🗓️</span> <span id="currentDate">-- --- ----</span>
+    </div>
+    <div class="divider">•</div>
+    <div class="time-box">
+      <span>⏰</span> <span id="currentTime">--:--:--</span>
+    </div>
+  </div>
+</main>
+
+<div id="toastNotification" class="toast-notification" role="status">
+  Welcome to Dayana's Website! ✨
+</div>
+
+<footer>
+  <div class="footer-socials" aria-label="Social media links">
+    <a class="footer-social-link" href="https://wa.me/601120756350" target="_blank" rel="noopener noreferrer" title="WhatsApp Me" aria-label="WhatsApp" onclick="showToast('Opening WhatsApp in new tab! 💬')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.188-1.359a9.93 9.93 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.934 9.934 0 0 0 19.08 4.92 9.903 9.903 0 0 0 12.031 2zm5.816 14.265c-.246.695-1.43 1.328-1.984 1.41-.508.074-1.148.105-1.852-.117-.429-.137-.976-.32-1.679-.625-2.953-1.274-4.883-4.246-5.031-4.442-.145-.195-1.203-1.598-1.203-3.047 0-1.45.758-2.164 1.027-2.457.27-.293.59-.367.785-.367.196 0 .391.004.563.012.18.008.422-.07.66.504.246.59.836 2.039.91 2.187.074.149.121.321.023.516-.097.195-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.308-.133.605.172.293.766 1.262 1.645 2.043 1.132 1.008 2.086 1.32 2.383 1.469.293.148.464.125.636-.074.172-.196.738-.859.934-1.153.195-.293.391-.246.66-.148.27.098 1.719.812 2.012.961.293.148.488.222.562.344.074.125.074.715-.172 1.41z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.tiktok.com/@nrddayyana" target="_blank" rel="noopener noreferrer" title="Follow on TikTok" aria-label="TikTok" onclick="showToast('Opening TikTok in new tab! 🎵')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.instagram.com/nrddayyana/" target="_blank" rel="noopener noreferrer" title="Follow on Instagram" aria-label="Instagram" onclick="showToast('Opening Instagram in new tab! ✨')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+      </svg>
+    </a>
+  </div>
+
+  <p>Made with ♡ by <b>Dayana</b></p>
+  <p>IMD318 • Personal Website</p>
+  <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
