@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experience | Nur Anisa Dayana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top" data-page-name="Experience">
+
+<!-- TOP BANNER -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A Little Space About Me</div>
+    <h1 id="pageTitle">Welcome to Dayana's Website!</h1>
+  </div>
+</header>
+
+<!-- MARQUEE BAWAH BANNER -->
+<div class="marquee-bar">
+  <marquee>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</marquee>
+</div>
+
+<!-- NAVIGATION MENU -->
+<div class="nav-wrap">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="index.html">MY SPACE ✦</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+      ☰ Menu
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" id="nav-home">Home Page</a></li>
+      <li><a href="biodata.html" id="nav-biodata">Biodata</a></li>
+      <li><a href="education.html" id="nav-education">Education</a></li>
+      <li><a href="experience.html" id="nav-experience" class="active">Experience</a></li>
+      <li><a href="family.html" id="nav-family">Family</a></li>
+      <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main class="container">
+  <div class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <span class="kicker">Career &amp; Practical Journey</span>
+        <h2>Experience</h2>
+        <p>Highlights, hands-on tasks, and key takeaways from my practical training.</p>
+      </div>
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>1. Internship</h3>
+          <span class="exp-meta">Kejora Development Holding Sdn. Bhd., Johor</span>
+        </div>
+
+        <div class="exp-gallery-strip">
+          <div class="exp-photo-card"><img src="gambar depan company.jpeg" alt="Internship moment 1"></div>
+          <div class="exp-photo-card"><img src="staff intern.jpeg" alt="Internship moment 2"></div>
+          <div class="exp-photo-card"><img src="separate filing ikut kategori booking.jpeg" alt="Internship moment 3"></div>
+          <div class="exp-photo-card"><img src="update file staff.jpeg" alt="Internship moment 4"></div>
+          <div class="exp-photo-card"><img src="filing intern.jpeg" alt="Internship moment 5"></div>
+          <div class="exp-photo-card"><img src="data entry intern.jpeg" alt="Internship moment 6"></div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Do</h3>
+            <ol>
+              <li>Incoming Correspondence &amp; Office Administration.</li>
+              <li>Asset Verification &amp; Inventory Stock Take.</li>
+              <li>Confidential HR Records &amp; File Management.</li>
+              <li>Booking Operations &amp; Excel Data Management.</li>
+              <li>Official Receipt Printing, Verification &amp; Financial Archiving.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get</h3>
+            <ol>
+              <li>Built punctuality, discipline, and time management.</li>
+              <li>Enhanced Microsoft Word and Excel skills in data entry, formulas, file labelling, and accuracy.</li>
+              <li>Strengthened teamwork by cooperating across departments.</li>
+              <li>Improved polite and professional corporate communication skills.</li>
+              <li>Understood corporate workflows, confidential record handling, financial organization, and stock-taking as a foundation for information management roles.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>2. Part-Time Job</h3>
+          <span class="exp-meta">Part-time Banquet Hotel The Westin Desaru Coast, Johor</span>
+        </div>
+
+        <div class="exp-gallery-strip">
+          <div class="exp-photo-card"><img src="me banquet pt.jpeg" alt="Banquet moment 1"></div>
+          <div class="exp-photo-card"><img src="banquet pt.jpeg" alt="Banquet moment 2"></div>
+          <div class="exp-photo-card"><img src="banquet pt1.jpeg" alt="Banquet moment 3"></div>
+          <div class="exp-photo-card"><img src="banquet pt2.jpeg" alt="Banquet moment 4"></div>
+          <div class="exp-photo-card"><img src="banquet pt3.jpeg" alt="Banquet moment 5"></div>
+          <div class="exp-photo-card"><img src="banquet pt4.jpeg" alt="Banquet moment 6"></div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Do</h3>
+            <ol>
+              <li>Set up tables, chairs, and event items.</li>
+              <li>Clean cutlery and set up dining tables.</li>
+              <li>Serve food, refill buffets, and pour drinks.</li>
+              <li>Welcome guests and help with their requests.</li>
+              <li>Clear dirty plates and tidy up the room after events.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get</h3>
+            <ol>
+              <li>Improve my communication skills when talking to guests.</li>
+              <li>Manage my time better during busy events.</li>
+              <li>Get to improve social skills.</li>
+              <li>Learn proper 5-star hotel service and etiquette.</li>
+              <li>Become more confident when dealing with different types of people.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <br><hr class="section-divider">
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>3. Club and Volunteering</h3>
+          <span class="exp-meta">Seketariat Rakan Muda and Community Service</span>
+        </div>
+
+        <div class="exp-split-gallery">
+          <div class="exp-split-group">
+            <h4 class="exp-group-label">Sekretariat Rakan Muda</h4>
+            <div class="exp-split-row">
+              <div class="exp-photo-card">
+                <img src="srm1.jpeg" alt="Sekretariat Rakan Muda 1">
+              </div>
+              <div class="exp-photo-card">
+                <img src="srm2.jpeg" alt="Sekretariat Rakan Muda 2">
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-vertical-divider"></div>
+
+          <div class="exp-split-group">
+            <h4 class="exp-group-label">Community Service</h4>
+            <div class="exp-split-row">
+              <div class="exp-photo-card">
+                <img src="community service1.jpeg" alt="Community Service 1">
+              </div>
+              <div class="exp-photo-card">
+                <img src="community service2.jpeg" alt="Community Service 2">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Get From Seketariat Rakan Muda</h3>
+            <ol>
+              <li>Gained experience as the Penolong Ketua Program for the <abbr title="Seketariat Rakan muda">SRM</abbr> Annual General Meeting.</li>
+              <li>Gained experience as a committee member for the <abbr title="Sukan Antara Program">SUPRO</abbr> program with Jawatankuasa Sukan Pelajar (JSP).</li>
+              <li>Served as Exco Rakan Niaga in SRM and gained experience opening booths and dealing with suppliers.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get From Community Service</h3>
+            <ol>
+              <li>Gained my first experience opening a sales booth to raise profit for community service.</li>
+              <li>Joined the "Rimbun Kasih Alam" activity at SK Gemereh, Segamat, which involved making clothes from recycled materials for the students.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- WIDGET JAM & TARIKH -->
+  <div class="cute-clock-widget" aria-live="off">
+    <div class="date-box">
+      <span>🗓️</span> <span id="currentDate">-- --- ----</span>
+    </div>
+    <div class="divider">•</div>
+    <div class="time-box">
+      <span>⏰</span> <span id="currentTime">--:--:--</span>
+    </div>
+  </div>
+</main>
+
+<div id="toastNotification" class="toast-notification" role="status">
+  Welcome to Dayana's Website! ✨
+</div>
+
+<footer>
+  <div class="footer-socials" aria-label="Social media links">
+    <a class="footer-social-link" href="https://wa.me/601120756350" target="_blank" rel="noopener noreferrer" title="WhatsApp Me" aria-label="WhatsApp" onclick="showToast('Opening WhatsApp in new tab! 💬')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.188-1.359a9.93 9.93 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.934 9.934 0 0 0 19.08 4.92 9.903 9.903 0 0 0 12.031 2zm5.816 14.265c-.246.695-1.43 1.328-1.984 1.41-.508.074-1.148.105-1.852-.117-.429-.137-.976-.32-1.679-.625-2.953-1.274-4.883-4.246-5.031-4.442-.145-.195-1.203-1.598-1.203-3.047 0-1.45.758-2.164 1.027-2.457.27-.293.59-.367.785-.367.196 0 .391.004.563.012.18.008.422-.07.66.504.246.59.836 2.039.91 2.187.074.149.121.321.023.516-.097.195-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.308-.133.605.172.293.766 1.262 1.645 2.043 1.132 1.008 2.086 1.32 2.383 1.469.293.148.464.125.636-.074.172-.196.738-.859.934-1.153.195-.293.391-.246.66-.148.27.098 1.719.812 2.012.961.293.148.488.222.562.344.074.125.074.715-.172 1.41z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.tiktok.com/@nrddayyana" target="_blank" rel="noopener noreferrer" title="Follow on TikTok" aria-label="TikTok" onclick="showToast('Opening TikTok in new tab! 🎵')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.instagram.com/nrddayyana/" target="_blank" rel="noopener noreferrer" title="Follow on Instagram" aria-label="Instagram" onclick="showToast('Opening Instagram in new tab! ✨')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+      </svg>
+    </a>
+  </div>
+
+  <p>Made with ♡ by <b>Dayana</b></p>
+  <p>IMD318 • Personal Website</p>
+  <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
