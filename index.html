@@ -804,6 +804,7 @@ table.edu-table td:nth-child(2) {
     padding-top: 25px;
   }
 }
+
 /* FAMILY LAYOUT (2 COLUMNS: PHOTOS LEFT, VERTICAL 9:16 VIDEO RIGHT) */
 .family-main-layout {
   display: grid;
@@ -826,7 +827,8 @@ table.edu-table td:nth-child(2) {
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: -0.01em;
-  color: var(--text);
+  color: var(--ink);
+  scroll-margin-top: 90px;
 }
 
 .three-photo-grid {
@@ -879,7 +881,7 @@ table.edu-table td:nth-child(2) {
 
 .photo-caption strong {
   display: block;
-  color: var(--text);
+  color: var(--ink);
   font-size: 0.94rem;
   font-weight: 700;
   margin-bottom: 2px;
@@ -899,7 +901,7 @@ table.edu-table td:nth-child(2) {
   margin: 4px 0 6px;
   font-size: 1.12rem;
   font-weight: 700;
-  color: var(--text);
+  color: var(--ink);
 }
 
 .family-side-media p {
@@ -922,7 +924,7 @@ table.edu-table td:nth-child(2) {
 
 .floating-hearts {
   font-size: 1.5rem;
-  color: var(--accent);
+  color: #8d70b1;
   display: inline-block;
   animation: floatAnim 2.5s ease-in-out infinite;
 }
@@ -930,6 +932,29 @@ table.edu-table td:nth-child(2) {
 @keyframes floatAnim {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
+}
+
+/* CUSTOM HOVER POPUP UNTUK IMAGE MAP */
+.family-hover-popup {
+  position: fixed;
+  background: linear-gradient(135deg, #30233e, #58436f);
+  color: #ffffff;
+  padding: 8px 15px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border: 1.5px solid #d9c4f5;
+  box-shadow: 0 8px 20px rgba(23, 19, 30, 0.28);
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0;
+  transform: translate(14px, 14px);
+  transition: opacity 0.15s ease;
+  white-space: nowrap;
+}
+
+.family-hover-popup.visible {
+  opacity: 1;
 }
 
 /* GALLERY */
@@ -1379,7 +1404,7 @@ footer p {
             <li>Watching Korean dramas</li>
             <li>Listening to musics</li>
             <li>Doing my makeup and take pictures</li>
-            <li>Exploring cozy cafes with friends</li>
+            <li>Exploring cozy cafes with friends (and staying hydrated with H<sub>2</sub>O!)</li>
           </ul>
         </div>
 
@@ -1593,7 +1618,7 @@ footer p {
         <p>My journey so far</p>
       </div>
 
-         <div class="experience-item">
+      <div class="experience-item">
         <div class="exp-sub-header">
           <h3>1. Internship</h3>
           <span class="exp-meta">Kejora Development Holding Sdn. Bhd., Johor</span>
@@ -1632,8 +1657,6 @@ footer p {
           </div>
         </div>
       </div>
-
-
 
       <div class="experience-item">
         <div class="exp-sub-header">
@@ -1675,10 +1698,9 @@ footer p {
         </div>
       </div>
 
-<br><hr class="section-divider">
+      <br><hr class="section-divider">
 
-
-        <div class="experience-item">
+      <div class="experience-item">
         <div class="exp-sub-header">
           <h3>3. Club and Volunteering</h3>
           <span class="exp-meta">Seketariat Rakan Muda and Community Service</span>
@@ -1734,13 +1756,10 @@ footer p {
             <ol>
               <li>Gained my first experience opening a sales booth to raise profit for community service.</li>
               <li>Joined the "Rimbun Kasih Alam" activity at SK Gemereh, Segamat, which involved making clothes from recycled materials for the students.</li>
-          </ol>
+            </ol>
           </div>
         </div>
-
       </div>
-    
-
 
       <div class="back-top-wrap">
         <a href="#top" class="anchor-btn">↑ Back to Top</a>
@@ -1759,22 +1778,110 @@ footer p {
 
       <div class="family-main-layout">
 
-        <!-- BAHAGIAN KIRI: FAMILY PHOTO (ATAS) + 3 PARENTS (4:5) + 3 SIBLINGS (4:5) -->
+        <!-- BAHAGIAN KIRI: FAMILY PHOTO (ATAS - IMAGE MAP) + 3 PARENTS (4:5) + 3 SIBLINGS (4:5) -->
         <div class="family-photos-column">
 
-          <!-- 1. GAMBAR FAMILY PHOTO MELINTANG DI ATAS -->
+          <!-- 1. GAMBAR FAMILY PHOTO -->
           <figure class="photo-card banner-photo">
-            <img src="family photo.jpeg" alt="Our Family Photo"
-                 onerror="this.src='https://placehold.co/900x350/e5d5f7/30233e?text=Family+Photo+(Landscape)'">
+            <img id="familyBannerImg" src="family photo.jpeg" alt="Our Family Photo" usemap="#family-map"
+                 onerror="this.src='https://placehold.co/1000x562/e5d5f7/30233e?text=Family+Photo+(Landscape)'">
+            
+            <map name="family-map" id="familyMap">
+             <!-- GAMBAR KIRI (GAMBAR LAMA) -->
+              <!-- Me -->
+              <area shape="rect" coords="30,50,99,200" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'Me (Nur Anisa Dayana Binti Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My dad -->
+              <area shape="rect" coords=120,100,225,160" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My dad (Alvani Bin Zainuddin)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My younger sister -->
+              <area shape="rect" coords="70,150,275,350" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger sister (Anniyah Safirah Binti Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My mom -->
+              <area shape="rect" coords="270,40,380,180" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My mom (Saerah Binti Ibrahim)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My younger brother -->
+              <area shape="rect" coords="285,120,435,540" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger brother (Mohamad Al-Iqqbal Bin Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My older brother -->
+              <area shape="rect" coords="380,40,498,485" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My older brother (Mohamad Al-Danish Bin Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                   
+
+
+              <!-- GAMBAR KANAN -->
+              <!-- Ayah Saya (Kanan) -->
+              <area shape="rect" coords="520,135,708,555" href="#parents-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My dad 🤍')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- Mak Saya (Kanan) -->
+              <area shape="rect" coords="655,155,758,465" href="#parents-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My mom 🌸')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- Saya (Dayana - Kanan) -->
+              <area shape="rect" coords="735,148,808,445" href="#siblings-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'Me ✨')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    onclick="showToast('Ini saya, Dayana! ✨')">
+
+              <!-- Abang Saya (Berkaca Mata - Kanan) -->
+              <area shape="rect" coords="785,135,885,515" href="#siblings-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My younger brother ✦')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                   
+
+              <!-- Adik Lelaki Saya (Paling Kanan) -->
+              <area shape="rect" coords="872,148,988,538" href="#siblings-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My brother ✿')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+            </map>
+
             <figcaption class="photo-caption">
-              <strong>✧ My Family Photos</strong>
-              A place called home
+              <strong> My Family Photos </strong>
+              A place called home 
             </figcaption>
           </figure>
 
           <!-- 2. BAHAGIAN MY PARENTS (3 GAMBAR 4:5) -->
           <div>
-            <h3 class="group-header">♡ My Parents</h3>
+            <h3 id="parents-section" class="group-header">♡ My Parents</h3>
             <div class="three-photo-grid">
               <figure class="photo-card">
                 <img src="parents1.jpeg" alt="My Parents 1"
@@ -1807,7 +1914,7 @@ footer p {
 
           <!-- 3. BAHAGIAN MY SIBLINGS (3 GAMBAR 4:5) -->
           <div>
-            <h3 class="group-header">✿ My Siblings</h3>
+            <h3 id="siblings-section" class="group-header">✿ My Siblings</h3>
             <div class="three-photo-grid">
               <figure class="photo-card">
                 <img src="sibling1.jpeg" alt="My Siblings 1"
@@ -2098,6 +2205,9 @@ footer p {
 
 </main>
 
+<!-- ELEMEN POPUP UNTUK HOVER IMAGE MAP -->
+<div id="familyHoverPopup" class="family-hover-popup"></div>
+
 <div id="toastNotification" class="toast-notification" role="status">
   Welcome to Dayana's Website! ✨
 </div>
@@ -2141,6 +2251,59 @@ function showToast(message) {
   }, 3000);
 }
 
+// Fungsi Pop-up Hover untuk Image Map Keluarga
+const familyPopup = document.getElementById("familyHoverPopup");
+
+function showFamilyPopup(e, text) {
+  if (!familyPopup) return;
+  familyPopup.textContent = text;
+  familyPopup.classList.add("visible");
+  moveFamilyPopup(e);
+}
+
+function moveFamilyPopup(e) {
+  if (!familyPopup) return;
+  familyPopup.style.left = e.clientX + "px";
+  familyPopup.style.top = e.clientY + "px";
+}
+
+function hideFamilyPopup() {
+  if (!familyPopup) return;
+  familyPopup.classList.remove("visible");
+}
+
+// Fungsi Melaraskan Koordinat Image Map Secara Automatik Mengikut Saiz Skrin
+function resizeFamilyImageMap() {
+  const img = document.getElementById("familyBannerImg");
+  const map = document.getElementById("familyMap");
+  if (!img || !map) return;
+
+  const baseWidth = 1000;
+  const baseHeight = 562;
+  const currentWidth = img.clientWidth;
+  const currentHeight = img.clientHeight;
+
+  if (!currentWidth || !currentHeight) return;
+
+  const scaleX = currentWidth / baseWidth;
+  const scaleY = currentHeight / baseHeight;
+
+  const areas = map.getElementsByTagName("area");
+  for (let area of areas) {
+    if (!area.dataset.origCoords) {
+      area.dataset.origCoords = area.getAttribute("coords");
+    }
+    const orig = area.dataset.origCoords.split(",").map(Number);
+    const scaled = [
+      Math.round(orig[0] * scaleX),
+      Math.round(orig[1] * scaleY),
+      Math.round(orig[2] * scaleX),
+      Math.round(orig[3] * scaleY)
+    ];
+    area.setAttribute("coords", scaled.join(","));
+  }
+}
+
 function navigateTo(pageId, pageName) {
   const pages = document.querySelectorAll('.page-content');
   pages.forEach(page => {
@@ -2168,6 +2331,10 @@ function navigateTo(pageId, pageName) {
   const menuToggle = document.getElementById("menuToggle");
   navList.classList.remove("open");
   menuToggle.setAttribute("aria-expanded", "false");
+
+  if (pageId === 'family') {
+    setTimeout(resizeFamilyImageMap, 50);
+  }
 
   if (pageName) {
     showToast("Viewing: " + pageName + " ✦");
@@ -2210,6 +2377,7 @@ updateClockAndDate();
 setInterval(updateClockAndDate, 1000);
 
 window.addEventListener("load", () => {
+  resizeFamilyImageMap();
   const hour = new Date().getHours();
   let greeting = "Welcome to Dayana's Space! ✨";
   if (hour < 12) greeting = "Good Morning! Welcome to Dayana's Website ☀️";
@@ -2218,6 +2386,8 @@ window.addEventListener("load", () => {
 
   setTimeout(() => showToast(greeting), 600);
 });
+
+window.addEventListener("resize", resizeFamilyImageMap);
 
 document.getElementById("year").textContent = new Date().getFullYear();
 </script>
